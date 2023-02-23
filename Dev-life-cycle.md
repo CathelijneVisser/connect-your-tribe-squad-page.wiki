@@ -8,7 +8,7 @@ We hebben eerst in ons team samen gebrainstormt over de verschilende manieren om
 Ik heb de leertaak geforked en ik heb node opgezet door middel van npm intsall en npm start, daarna ben ik gaan bouwen. 
 
 ## Intregeren: 
-Ik heb mijn sit online gezet via cyclic.sh.
+Ik heb mijn site online gezet via cyclic.sh. 
 
 ## Testen:
-Ik heb een lighthouse check gedaan, en 
+Ik heb een lighthouse check gedaan, en daar de problemen op gelost. Ik heb getest dat je door mijn site heen kan tabben. 
