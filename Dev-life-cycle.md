@@ -11,4 +11,4 @@ Ik heb de leertaak geforked en ik heb node opgezet door middel van npm intsall e
 Ik heb mijn site online gezet via cyclic.sh. 
 
 ## Testen:
-Ik heb een lighthouse check gedaan, en daar de problemen op gelost. Ik heb getest dat je door mijn site heen kan tabben. 
+Ik heb een lighthouse check gedaan, en daar de problemen op gelost. Ik heb getest dat je goed door mijn site heen kan tabben. Ik heb een design revieuw gedaan en ik heb daar de issues van opgelost. En ik heb dde html validator gebruikt en daar problemen opgelost.
