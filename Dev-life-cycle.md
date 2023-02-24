@@ -28,5 +28,8 @@ Ik heb een lighthouse check gedaan, en daar de problemen op gelost. Ik heb getes
 ## Analyseren:
 We hebben in een groepje gekeken naar welke website de beste was. Toen we dat hadden besloten hebben we gekeken naar wat we er nog aan wouden doen en issues ingeschoten. We hebben daar een beetje ene plan gemaakt. We zijn allemaal naar de repo geinvite. 
 
-##Bouwen 
+## Bouwen 
 We hebben aan de issues gewerkt. Ik heb een anker point in de website gegoid en ik heb de issues bijgehouden. En ik heb de code geprobeert te refactoren.
+
+## Testsen 
+We hebben tijdens het bouwen getest of wat we maakte werkte en ik heb een lighthouse check gedaan en daar wat problemen opgelost.
