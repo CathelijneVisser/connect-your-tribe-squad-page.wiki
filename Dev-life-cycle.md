@@ -3,9 +3,10 @@ We hebben eerst in de hele squad met telefoons gekeken waar je allemaal op kan f
 
 ## Ontwerpen:
 We hebben eerst in ons team samen gebrainstormt over de verschilende manieren om de informatie te filteren, en daarna zijn we allemaal zelf gaan schetsten. Ik heb de schets overgenomen in figma, zodat ik ook naar kleuren kon kijken.
-![schets7](https://user-images.githubusercontent.com/112855711/221170907-03b01edc-d268-4679-a6ad-8048b918c184.jpg)
-![schets8](https://user-images.githubusercontent.com/112855711/221170910-04c852b1-2bd7-46b7-9bbd-7b9eee0f11e3.jpg)
-![schets9](https://user-images.githubusercontent.com/112855711/221170911-6364f290-a9fa-410a-b9ab-58ba09749532.jpg)
+
+<img src="https://user-images.githubusercontent.com/112855711/221170907-03b01edc-d268-4679-a6ad-8048b918c184.jpg" alt="" width="20%">
+<img src="https://user-images.githubusercontent.com/112855711/221170910-04c852b1-2bd7-46b7-9bbd-7b9eee0f11e3.jpg" alt="" width="20%">
+<img src="https://user-images.githubusercontent.com/112855711/221170911-6364f290-a9fa-410a-b9ab-58ba09749532.jpg" alt="" width="20%">
 
 
 ## Bouwen:
