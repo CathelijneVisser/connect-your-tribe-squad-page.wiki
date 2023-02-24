@@ -23,3 +23,10 @@ Ik heb mijn site online gezet via cyclic.sh. Ik had tijdelijk dat hij een error 
 
 ## Testen:
 Ik heb een lighthouse check gedaan, en daar de problemen op gelost. Ik heb getest dat je goed door mijn site heen kan tabben. Ik heb een design revieuw gedaan en ik heb daar de issues van opgelost. En ik heb dde html validator gebruikt en daar problemen opgelost.
+
+
+## Analyseren:
+We hebben in een groepje gekeken naar welke website de beste was. Toen we dat hadden besloten hebben we gekeken naar wat we er nog aan wouden doen en issues ingeschoten. We hebben daar een beetje ene plan gemaakt. We zijn allemaal naar de repo geinvite. 
+
+##Bouwen 
+We hebben aan de issues gewerkt. Ik heb een anker point in de website gegoid en ik heb de issues bijgehouden. En ik heb de code geprobeert te refactoren.
