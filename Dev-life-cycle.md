@@ -3,9 +3,13 @@ We hebben eerst in de hele squad met telefoons gekeken waar je allemaal op kan f
 
 ## Ontwerpen:
 We hebben eerst in ons team samen gebrainstormt over de verschilende manieren om de informatie te filteren, en daarna zijn we allemaal zelf gaan schetsten. Ik heb de schets overgenomen in figma, zodat ik ook naar kleuren kon kijken.
+![schets7](https://user-images.githubusercontent.com/112855711/221170907-03b01edc-d268-4679-a6ad-8048b918c184.jpg)
+![schets8](https://user-images.githubusercontent.com/112855711/221170910-04c852b1-2bd7-46b7-9bbd-7b9eee0f11e3.jpg)
+![schets9](https://user-images.githubusercontent.com/112855711/221170911-6364f290-a9fa-410a-b9ab-58ba09749532.jpg)
+
 
 ## Bouwen:
-Ik heb de leertaak geforked en ik heb node opgezet door middel van npm intsall en npm start, daarna ben ik gaan bouwen. Ik heb de stuiterballen met een div naast elkaar gezet en dan met absolute en re
+Ik heb de leertaak geforked en ik heb node opgezet door middel van npm intsall en npm start, daarna ben ik gaan bouwen. Ik heb de stuiterballen met een div naast elkaar gezet en dan met absolute en relative ervoor gezorgt dat de ballen buiten de div kunnen staan. Ik heb een keyframe voor de animatie gebruikt, die start d.m.v een variable bij elke bal op een iets ander moment. Ik heb een navigatie gemaakt waar je op de persoon kan klikken zodat de desbetreffende bal geel word. Dit doe ik door een anker te gebruiken die op het id van de bal pakt.
 
 ## Intregeren: 
 Ik heb mijn site online gezet via cyclic.sh. Ik had tijdelijk dat hij een error had omdat ik per ongeluk 2x een port had gedefinieërd.
